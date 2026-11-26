@@ -1,0 +1,36 @@
+Script started on 2026-11-24 23:50:31+00:00 [TERM="linux" TTY="/dev/tty1" COLUMNS="160" LINES="50"]
+[?2004hestudiante@ubuntu-demo:~/shelldoc$ pwd
+[?2004l/home/estudiante/shelldoc
+[?2004hestudiante@ubuntu-demo:~/shelldoc$ whoami
+[?2004lestudiante
+[?2004hestudiante@ubuntu-demo:~/shelldoc$ date
+[?2004lmar 24 nov 2026 23:54:28 UTC
+[?2004hestudiante@ubuntu-demo:~/shelldoc$ uname -a
+[?2004lLinux ubuntu-demo 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 x86_64 GNU/Linux
+[?2004hestudiante@ubuntu-demo:~/shelldoc$ mak[K[Kkdir -p demo/subcarpeta
+[?2004l[?2004hestudiante@ubuntu-demo:~/shelldoc$ print "lin[K[K[KLinea 1: usuario [Kç[K}[Kç[KÇ[K*[K^"ÑL"Ñ_:[K[K[K[K[K[K[K[K[K[K[Krio!·[K[K•[K{~ł}][þ[K[K[K[K[K[K[K¿?=)(/&/&%$·"!ª[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K,\}[K[K[K\[K \$USER}[K\nlinea 2: ruta\+ [K[K[K \"/home/estudiante\"\nLinea 3: simbolo ·[Kª[K![K"[K·[K$[K&[K/[K!·•++-[K[K[K[K[K[K{~[K[K~}][[K[K[K[K,\[K[K[K\[K}][{{¬½~~#+++++++++++++[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kbolo ½[K~[K# y barra \\ \n" [K `[K<[K>demo/datos.txt
+[?2004lCommand 'print' not found, but can be installed with:
+sudo apt install mailcap
+[?2004hestudiante@ubuntu-demo:~/shelldoc$ printf 0[K?[K,[K\[K}[K][K,¿?[K[K[K[K =[K)[Kª[Kº[K!"[K[K·[K$[K_:;"ÑÇ*^¿?=)(/&%$·"[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K¡'[K[K'A: $USER[KR\nB: 2[K"ruta"\nC: ·[K[K #[K[K#[K 3333[K[K[K[K# y \\\n' b[K>demo/datos.txt
+[?2004l[?2004hestudiante@ubuntu-demo:~/shelldoc$ cat demo/datos.txt
+[?2004lA: $USER
+B: "ruta"
+C: # y \
+[?2004hestudiante@ubuntu-demo:~/shelldoc$ ls -la dema[Ko
+[?2004ltotal 16
+drwxrwxr-x 3 estudiante estudiante 4096 Nov 24 23:59 [0m[01;34m.[0m
+drwxrwxr-x 3 estudiante estudiante 4096 Nov 24 23:54 [01;34m..[0m
+-rw-rw-r-- 1 estudiante estudiante   28 Nov 25 00:03 datos.txt
+drwxrwxr-x 2 estudiante estudiante 4096 Nov 24 23:54 [01;34msubcarpeta[0m
+[?2004hestudiante@ubuntu-demo:~/shelldoc$ wc -l demo}[K\[K/datod[Ks.txt
+[?2004l3 demo/datos.txt
+[?2004hestudiante@ubuntu-demo:~/shelldoc$ head -n 3 /ey[Ktc/os-release
+[?2004lPRETTY_NAME="Ubuntu 26.04.1 LTS"
+NAME="Ubuntu"
+VERSION_ID="26.04"
+[?2004hestudiante@ubuntu-demo:~/shelldoc$ echo 'Fin de la sesion'
+[?2004lFin de la sesion
+[?2004hestudiante@ubuntu-demo:~/shelldoc$ exiit[K[Kt
+[?2004lexit
+
+Script done on 2026-11-25 00:08:56+00:00 [COMMAND_EXIT_CODE="0"]

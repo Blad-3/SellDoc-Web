@@ -1,0 +1,398 @@
+---
+title: "ShellDoc Web"
+subtitle: "Linux · Python · Quarto"
+author: "Escuela Politécnica Nacional"
+lang: es
+format:
+  revealjs:
+    theme: dark
+    css: estilos.css
+    slide-number: true
+    transition: slide
+    background-transition: fade
+    progress: true
+    center: false
+    width: 1280
+    height: 720
+    code-line-numbers: false
+    footer: "EPN | Sistemas Operativos | 2026-B"
+---
+
+## Comando 1
+
+::: {.columns}
+
+::: {.column width="35%"}
+
+### Comando
+
+```{.bash .terminal-comando}
+$ pwd
+```
+
+Comando registrado en Linux.
+
+:::
+
+::: {.column width="65%"}
+
+### Resultado
+
+```{.text .terminal-resultado}
+
+/home/estudiante/shelldoc
+```
+
+Salida registrada en la sesión.
+
+:::
+
+:::
+
+## Comando 2
+
+::: {.columns}
+
+::: {.column width="35%"}
+
+### Comando
+
+```{.bash .terminal-comando}
+$ whoami
+```
+
+Comando registrado en Linux.
+
+:::
+
+::: {.column width="65%"}
+
+### Resultado
+
+```{.text .terminal-resultado}
+
+estudiante
+```
+
+Salida registrada en la sesión.
+
+:::
+
+:::
+
+## Comando 3
+
+::: {.columns}
+
+::: {.column width="35%"}
+
+### Comando
+
+```{.bash .terminal-comando}
+$ date
+```
+
+Comando registrado en Linux.
+
+:::
+
+::: {.column width="65%"}
+
+### Resultado
+
+```{.text .terminal-resultado}
+
+mar 24 nov 2026 23:54:28 UTC
+```
+
+Salida registrada en la sesión.
+
+:::
+
+:::
+
+## Comando 4
+
+::: {.columns}
+
+::: {.column width="35%"}
+
+### Comando
+
+```{.bash .terminal-comando}
+$ uname -a
+```
+
+Comando registrado en Linux.
+
+:::
+
+::: {.column width="65%"}
+
+### Resultado
+
+```{.text .terminal-resultado}
+
+Linux ubuntu-demo 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 x86_64 GNU/Linux
+```
+
+Salida registrada en la sesión.
+
+:::
+
+:::
+
+## Comando 5
+
+::: {.columns}
+
+::: {.column width="35%"}
+
+### Comando
+
+```{.bash .terminal-comando}
+$ mkdir -p demo/subcarpeta
+```
+
+Comando registrado en Linux.
+
+:::
+
+::: {.column width="65%"}
+
+### Resultado
+
+```{.text .terminal-resultado}
+(Sin salida)
+```
+
+Salida registrada en la sesión.
+
+:::
+
+:::
+
+## Comando 6
+
+::: {.columns}
+
+::: {.column width="35%"}
+
+### Comando
+
+```{.bash .terminal-comando}
+$ print "Linea 1: usuario \$USER\nlinea 2: ruta \"/home/estudiante\"\nLinea 3: simbolo # y barra \\ \n" >demo/datos.txt
+```
+
+Comando registrado en Linux.
+
+:::
+
+::: {.column width="65%"}
+
+### Resultado
+
+```{.text .terminal-resultado}
+
+Command 'print' not found, but can be installed with:
+sudo apt install mailcap
+```
+
+Salida registrada en la sesión.
+
+:::
+
+:::
+
+## Comando 7
+
+::: {.columns}
+
+::: {.column width="35%"}
+
+### Comando
+
+```{.bash .terminal-comando}
+$ printf 'A: $USER\nB: "ruta"\nC: # y \\\n' >demo/datos.txt
+```
+
+Comando registrado en Linux.
+
+:::
+
+::: {.column width="65%"}
+
+### Resultado
+
+```{.text .terminal-resultado}
+(Sin salida)
+```
+
+Salida registrada en la sesión.
+
+:::
+
+:::
+
+## Comando 8
+
+::: {.columns}
+
+::: {.column width="35%"}
+
+### Comando
+
+```{.bash .terminal-comando}
+$ cat demo/datos.txt
+```
+
+Comando registrado en Linux.
+
+:::
+
+::: {.column width="65%"}
+
+### Resultado
+
+```{.text .terminal-resultado}
+
+A: $USER
+B: "ruta"
+C: # y \
+```
+
+Salida registrada en la sesión.
+
+:::
+
+:::
+
+## Comando 9
+
+::: {.columns}
+
+::: {.column width="35%"}
+
+### Comando
+
+```{.bash .terminal-comando}
+$ ls -la demo
+```
+
+Comando registrado en Linux.
+
+:::
+
+::: {.column width="65%"}
+
+### Resultado
+
+```{.text .terminal-resultado}
+
+total 16
+drwxrwxr-x 3 estudiante estudiante 4096 Nov 24 23:59 .
+drwxrwxr-x 3 estudiante estudiante 4096 Nov 24 23:54 ..
+-rw-rw-r-- 1 estudiante estudiante   28 Nov 25 00:03 datos.txt
+drwxrwxr-x 2 estudiante estudiante 4096 Nov 24 23:54 subcarpeta
+```
+
+Salida registrada en la sesión.
+
+:::
+
+:::
+
+## Comando 10
+
+::: {.columns}
+
+::: {.column width="35%"}
+
+### Comando
+
+```{.bash .terminal-comando}
+$ wc -l demo/datos.txt
+```
+
+Comando registrado en Linux.
+
+:::
+
+::: {.column width="65%"}
+
+### Resultado
+
+```{.text .terminal-resultado}
+
+3 demo/datos.txt
+```
+
+Salida registrada en la sesión.
+
+:::
+
+:::
+
+## Comando 11
+
+::: {.columns}
+
+::: {.column width="35%"}
+
+### Comando
+
+```{.bash .terminal-comando}
+$ head -n 3 /etc/os-release
+```
+
+Comando registrado en Linux.
+
+:::
+
+::: {.column width="65%"}
+
+### Resultado
+
+```{.text .terminal-resultado}
+
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+NAME="Ubuntu"
+VERSION_ID="26.04"
+```
+
+Salida registrada en la sesión.
+
+:::
+
+:::
+
+## Comando 12
+
+::: {.columns}
+
+::: {.column width="35%"}
+
+### Comando
+
+```{.bash .terminal-comando}
+$ echo 'Fin de la sesion'
+```
+
+Comando registrado en Linux.
+
+:::
+
+::: {.column width="65%"}
+
+### Resultado
+
+```{.text .terminal-resultado}
+
+Fin de la sesion
+```
+
+Salida registrada en la sesión.
+
+:::
+
+:::

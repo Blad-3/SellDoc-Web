@@ -1,0 +1,145 @@
+---
+title: "ShellDoc Web"
+subtitle: "Linux · Python · Quarto"
+author: "Escuela Politécnica Nacional"
+lang: es
+format:
+  revealjs:
+    theme: dark
+    css: estilos.css
+    slide-number: true
+    transition: slide
+    background-transition: fade
+    progress: true
+    center: false
+    width: 1280
+    height: 720
+    code-line-numbers: false
+    footer: "EPN | Sistemas Operativos | 2026-B"
+---
+
+## Comando 1: pwd
+
+::: {.columns}
+
+::: {.column width="48%"}
+
+### Comando
+
+```{.bash .terminal-comando}
+$ pwd
+```
+
+Comando registrado en Linux.
+
+:::
+
+::: {.column width="48%"}
+
+### Resultado
+
+```{.text .terminal-resultado}
+/home/justin/shelldoc
+```
+
+Salida registrada en la sesión.
+
+:::
+
+:::
+
+## Comando 2: whoami
+
+::: {.columns}
+
+::: {.column width="48%"}
+
+### Comando
+
+```{.bash .terminal-comando}
+$ whoami
+```
+
+Comando registrado en Linux.
+
+:::
+
+::: {.column width="48%"}
+
+### Resultado
+
+```{.text .terminal-resultado}
+justin
+```
+
+Salida registrada en la sesión.
+
+:::
+
+:::
+
+## Comando 3: python3 --version
+
+::: {.columns}
+
+::: {.column width="48%"}
+
+### Comando
+
+```{.bash .terminal-comando}
+$ python3 --version
+```
+
+Comando registrado en Linux.
+
+:::
+
+::: {.column width="48%"}
+
+### Resultado
+
+```{.text .terminal-resultado}
+Python 3.14.4
+```
+
+Salida registrada en la sesión.
+
+:::
+
+:::
+## Comando 4: ls -lh
+
+::: {.columns}
+
+::: {.column width="35%"}
+
+### Comando
+
+```{.bash .terminal-comando}
+$ ls -lh
+```
+
+Comando registrado en Linux.
+
+:::
+
+::: {.column width="65%"}
+
+### Resultado
+
+```{.text .terminal-resultado}
+total 135M
+drwxrwxr-x 3 justin justin 4,0K Oct  5 20:12 justin_practica
+drwxrwxr-x 4 justin justin 4,0K Nov 18 03:46 lab_ipc
+drwxrwxr-x 3 justin justin 4,0K Oct 24 01:48 laboratorio_procesos
+-rw-rw-r-- 1 justin justin 135M Oct 30 16:05 quarto-1.11.9-linux-amd64.deb
+drwxrwxr-x 5 justin justin 4,0K Nov 24 17:54 shelldoc
+drwxrwxr-x 3 justin justin 4,0K Oct 31 14:48 tarea_procesos
+```
+
+Salida registrada en la sesión.
+
+:::
+
+:::
+
